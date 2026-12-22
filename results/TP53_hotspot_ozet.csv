@@ -1,0 +1,7 @@
+﻿position,reference_aa,Clustal_filtered_entropy_bits,Clustal_filtered_conservation,Clustal_filtered_gap_or_unknown_pct,MAFFT_filtered_entropy_bits,MAFFT_filtered_conservation,MAFFT_filtered_gap_or_unknown_pct,missense_row_count,unique_patient_position_count,unique_patient_variant_count,hotspot_requested
+175,R,-0.0,1.0,0.0,-0.0,1.0,0.0,167,167,167,True
+245,G,-0.0,1.0,0.0,-0.0,1.0,0.0,91,88,90,True
+248,R,-0.0,1.0,0.0,-0.0,1.0,0.0,224,222,223,True
+249,R,-0.0,1.0,0.0,-0.0,1.0,0.0,45,45,45,True
+273,R,-0.0,1.0,0.0,-0.0,1.0,0.0,267,266,267,True
+282,R,-0.0,1.0,0.0,-0.0,1.0,0.0,89,89,89,True

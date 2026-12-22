@@ -1,0 +1,7 @@
+﻿position,reference_aa,Clustal_filtered_entropy_bits,Clustal_filtered_conservation,Clustal_filtered_gap_or_unknown_pct,MAFFT_filtered_entropy_bits,MAFFT_filtered_conservation,MAFFT_filtered_gap_or_unknown_pct,missense_row_count,unique_patient_position_count,unique_patient_variant_count,hotspot_requested,NCI_missense_rows,NCI_unique_individual_position,cBioPortal_pct_of_person_position_events,NCI_pct_of_person_position_events
+175,R,-0.0,1.0,0.0,-0.0,1.0,0.0,167,167,167,True,1227,1224,6.137449467107681,6.310254163014899
+245,G,-0.0,1.0,0.0,-0.0,1.0,0.0,91,88,90,True,783,782,3.2341051084160237,4.031551270815075
+248,R,-0.0,1.0,0.0,-0.0,1.0,0.0,224,222,223,True,1662,1650,8.158765159867695,8.506470072691654
+249,R,-0.0,1.0,0.0,-0.0,1.0,0.0,45,45,45,True,651,651,1.6538037486218302,3.356189101407434
+273,R,-0.0,1.0,0.0,-0.0,1.0,0.0,267,266,267,True,1632,1628,9.775817714075707,8.39305047172243
+282,R,-0.0,1.0,0.0,-0.0,1.0,0.0,89,89,89,True,652,649,3.270856302829842,3.3458782285920505

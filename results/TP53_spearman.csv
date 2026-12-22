@@ -1,0 +1,9 @@
+﻿method,subset,metric,n,rho,pvalue
+Clustal,all393,unique_patient_position_count,393,0.5415039894144881,2.5329700101141062e-31
+Clustal,all393,missense_row_count,393,0.5416440319109752,2.4282621948666185e-31
+Clustal,gap_le20,unique_patient_position_count,365,0.5539321716814237,9.699861374555873e-31
+Clustal,gap_le20,missense_row_count,365,0.5541005531798254,9.234564218893801e-31
+MAFFT,all393,unique_patient_position_count,393,0.5132218298322826,8.638096069557847e-28
+MAFFT,all393,missense_row_count,393,0.5133555541156547,8.326876803688978e-28
+MAFFT,gap_le20,unique_patient_position_count,365,0.5326940344260246,3.846487039447729e-28
+MAFFT,gap_le20,missense_row_count,365,0.5328472410743538,3.6895520618678215e-28

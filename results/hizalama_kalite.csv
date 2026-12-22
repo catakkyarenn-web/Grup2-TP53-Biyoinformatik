@@ -1,0 +1,5 @@
+﻿method,dataset,n_sequences,original_columns,columns_without_all_gap,reference_positions,mean_entropy,invariant_positions,positions_gap_gt20,mean_conservation,sequence_mismatch
+Clustal,all31,31,424,424,393,1.1048100999787174,87,46,0.7443710131860696,0
+Clustal,filtered,26,424,424,393,1.0498221591111256,94,28,0.7570940246893474,0
+MAFFT,all31,31,439,439,393,1.0389928359622562,90,48,0.7595996941292624,0
+MAFFT,filtered,26,439,436,393,0.9875951709890192,97,28,0.7714919940113539,0

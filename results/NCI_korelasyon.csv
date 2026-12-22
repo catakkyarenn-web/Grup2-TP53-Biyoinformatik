@@ -1,0 +1,4 @@
+﻿A,B,n,rho,pvalue
+unique_patient_position_count,NCI_unique_individual_position,393,0.7175450873951669,2.1566902756616417e-63
+MAFFT_filtered_conservation,NCI_unique_individual_position,393,0.44099897481185996,3.931745644979641e-20
+Clustal_filtered_conservation,NCI_unique_individual_position,393,0.5029323225087412,1.3859635126753132e-26
